@@ -1,0 +1,1 @@
+function e(e,t,n=[]){let r=String(t.query??``).trim().toLocaleLowerCase(),i=Object.entries(t).filter(([e,t])=>e!==`query`&&t!==``);return e.filter(e=>{let t=!r||n.some(t=>String(e[t]??``).toLocaleLowerCase().includes(r)),a=i.every(([t,n])=>String(e[t]??``)===String(n));return t&&a})}export{e as t};
